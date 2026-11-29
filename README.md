@@ -87,6 +87,7 @@ All tests were performed on the provided simulated target for learning purposes 
 **Evidence:**
 The file was publicly accessible without any authentication and was downloaded directly from the directory listing. The file header contains the following warning:
 > `WARNING: contains confidential staff and shareholder records`
+> ![](metadata1.png)
 
 **Content Found:**
 - `staff` table with columns: `full_name, job_title, department, email, phone, national_id, monthly_salary_zar, date_joined`
