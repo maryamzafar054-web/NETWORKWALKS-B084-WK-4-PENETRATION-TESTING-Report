@@ -120,8 +120,6 @@ Disallow: /old/
 
 **Recommendation:** Use parameterized queries / prepared statements. Implement input validation and WAF rules for SQL injection patterns.
 
-<img src="Evidence/M1_Initial_Access/login-bypass.png" width="800">
-<img src="Evidence/M1_Authentication_Bypass/sqli-login-bypass-admin.png" width="800">
 
 ### [HIGH] 9. Sensitive PDFs Exposed via Directory Listing - M2 Cracking
 
@@ -199,3 +197,4 @@ A massive shoutout and thank you to Sir Waqas Karim (CCIE) for your incredible m
 Feeling proud of this milestone and ready for the next challenge!
 
 *- Maryam Zafar| Batch B084*
+*- Cybersecurity-Intern*
